@@ -1,22 +1,20 @@
 {
-  "generated": "2026-11-20",
+  "generated": "2026-11-27",
   "proposals": [
     {
       "action": "add",
-      "id": "proposal-2026-11-20--2026-11-18--en-40000-cra-standards-published",
-      "reason": "First CRA standards published, establishing vocabulary and lifecycle principles for digital products.",
+      "id": "proposal-2026-11-27--2026-11-26--mdcg-2026-7-technical-psur-reports",
+      "reason": "New MDCG guidance published defining submission and evaluation of technical documentation assessment reports and PSUR in EUDAMED.",
       "card": {
-        "id": "2026-11-18--en-40000-cra-standards-published",
-        "d": "2026-11-18",
-        "l": "18 Nov 2026",
+        "id": "2026-11-26--mdcg-2026-7-technical-psur-reports",
+        "d": "2026-11-26",
+        "l": "26 Nov 2026",
         "y": 2026,
-        "t": "EN 40000 CRA Standards Published",
-        "x": "EN 40000-1-1 (cybersecurity vocabulary) and EN 40000-1-2 (lifecycle principles) published as first CRA foundations. Medical devices with equivalent sectoral rules (MDR cybersecurity) may be excluded.",
-        "u": "https://digital-strategy.ec.europa.eu/en/news/first-european-standard-published-support-cyber-resilience-act",
+        "t": "MDCG 2026-7: Technical Assessment & PSUR Reports",
+        "x": "New guidance on submission and evaluation of technical documentation assessment reports and PSUR within EUDAMED. Applies immediately.",
+        "u": "https://health.ec.europa.eu/node/17927",
         "tp": [
-          "cyber",
-          "mdr",
-          "standards"
+          "mdr"
         ],
         "tg": [
           "new",
@@ -27,17 +25,17 @@
     },
     {
       "action": "update",
-      "id": "proposal-2026-11-20--2026-11-28--eudamed-existing-devices-registration-deadline",
+      "id": "proposal-2026-11-27--2026-11-28--eudamed-existing-devices-registration-deadline",
       "existing_id": "2026-11-28--eudamed-existing-devices-registration-deadline",
-      "reason": "Deadline confirmed for registration of all existing devices; industry advised to complete by 27 Nov (Friday) to avoid weekend complications.",
+      "reason": "Status elevated to critical with performance issues reported; deadline confirmed by Commission on 23 Nov.",
       "card": {
         "id": "2026-11-28--eudamed-existing-devices-registration-deadline",
         "d": "2026-11-28",
         "l": "28 Nov 2026",
         "y": 2026,
         "t": "EUDAMED — Existing Devices Registration Deadline",
-        "x": "All devices on market before 28 May 2026 must be registered in EUDAMED. Register by Friday 27 Nov to avoid weekend complications. National organizational data must be updated by 31 Dec 2026 for 2027 surveillance fees.",
-        "u": "https://www.dm-experts.fr/2026/11/enregistrement-des-dispositifs-se-preparer-pour-le-27-novembre-et-au-dela/",
+        "x": "All devices marketed before 28 May 2026 and still on EU market must be registered in UDI/Devices module. Non-compliance prohibits market access. EUDAMED performance issues reported since 23 Nov.",
+        "u": "https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance_en",
         "tp": [
           "mdr"
         ],
@@ -50,18 +48,42 @@
     },
     {
       "action": "add",
-      "id": "proposal-2026-11-20--2026-10-30--mdcg-2026-4-rev1-sscp-eudamed",
-      "reason": "MDCG revised position paper clarifying SS(C)P summary management in EUDAMED after mandatory use.",
+      "id": "proposal-2026-11-27--2026-11-18--en-40000-1-1-en-40000-1-2-cra-standards",
+      "reason": "First two CRA harmonised standards published: vocabulary (EN 40000-1-1) and risk management lifecycle (EN 40000-1-2).",
       "card": {
-        "id": "2026-10-30--mdcg-2026-4-rev1-sscp-eudamed",
-        "d": "2026-10-30",
-        "l": "30 Oct 2026",
+        "id": "2026-11-18--en-40000-1-1-en-40000-1-2-cra-standards",
+        "d": "2026-11-18",
+        "l": "18 Nov 2026",
         "y": 2026,
-        "t": "MDCG 2026-4 rev.1 — SS(C)P Management Updated",
-        "x": "Revised guidance clarifies workflow for uploading SS(C)P summaries in EUDAMED after mandatory use. No new deadlines beyond existing obligations.",
-        "u": "https://health.ec.europa.eu/latest-updates/new-revision-mdcg-position-paper-management-sscp-eudamed-after-mandatory-use-2026-10-30_en",
+        "t": "EN 40000-1-1 & EN 40000-1-2: First CRA Standards",
+        "x": "First two Cyber Resilience Act standards published: EN 40000-1-1 (vocabulary) and EN 40000-1-2 (risk management and lifecycle). MD excluded but useful reference framework.",
+        "u": "https://standards.cencenelec.eu/ords/f?p=CEN:84",
         "tp": [
-          "mdr"
+          "cyber",
+          "standards"
+        ],
+        "tg": [
+          "new",
+          "high"
+        ],
+        "v": "h"
+      }
+    },
+    {
+      "action": "add",
+      "id": "proposal-2026-11-27--2026-11-23--mhra-nice-ai-mental-health-sandbox",
+      "reason": "MHRA and NICE launched AI mental health regulatory sandbox to evaluate AI technologies in mental healthcare.",
+      "card": {
+        "id": "2026-11-23--mhra-nice-ai-mental-health-sandbox",
+        "d": "2026-11-23",
+        "l": "23 Nov 2026",
+        "y": 2026,
+        "t": "UK: AI in Mental Health Regulatory Sandbox",
+        "x": "MHRA and NICE launch 'AI in Mental Health Airlock' sandbox to evaluate AI technologies in mental healthcare settings.",
+        "u": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
+        "tp": [
+          "uk",
+          "ai"
         ],
         "tg": [
           "new",
@@ -72,62 +94,88 @@
     },
     {
       "action": "add",
-      "id": "proposal-2026-11-20--2026-11-13--en-60601-2-4-a2-defibrillators",
-      "reason": "Amendment to IEC 60601-2-4 for cardiac defibrillators published, may affect safety and performance requirements.",
+      "id": "proposal-2026-11-27--2026-11-25--ansm-ai-chatbot-adverse-events-report",
+      "reason": "ANSM reports 8 adverse events in France from AI conversational tool medication advice, including one hospitalization.",
       "card": {
-        "id": "2026-11-13--en-60601-2-4-a2-defibrillators",
+        "id": "2026-11-25--ansm-ai-chatbot-adverse-events-report",
+        "d": "2026-11-25",
+        "l": "25 Nov 2026",
+        "y": 2026,
+        "t": "France: 8 AI Chatbot Adverse Events Reported",
+        "x": "ANSM documents 8 adverse events from erroneous AI conversational tool medication advice, including one hospitalization. Signals emerging risk from unregulated AI healthcare use.",
+        "u": "https://ansm.sante.fr/",
+        "tp": [
+          "france",
+          "ai"
+        ],
+        "tg": [
+          "new",
+          "high"
+        ],
+        "v": "h"
+      }
+    },
+    {
+      "action": "add",
+      "id": "proposal-2026-11-27--2026-11-24--fpr-en-iso-24970-ai-logging-vote-complete",
+      "reason": "FprEN ISO/IEC 24970 AI system logging standard completed final approval, publication scheduled 25 Jan 2027.",
+      "card": {
+        "id": "2026-11-24--fpr-en-iso-24970-ai-logging-vote-complete",
+        "d": "2026-11-24",
+        "l": "24 Nov 2026",
+        "y": 2026,
+        "t": "FprEN ISO/IEC 24970: AI Logging Standard Approved",
+        "x": "Final approval completed for AI system logging standard (AI Act Article 12 high-risk systems). Publication scheduled 25 Jan 2027.",
+        "u": "https://standards.cencenelec.eu/ords/f?p=205:22:::::FSP_ORG_ID,FSP_LANG_ID:2916257,25",
+        "tp": [
+          "ai",
+          "standards"
+        ],
+        "tg": [
+          "new",
+          "high"
+        ],
+        "v": "h"
+      }
+    },
+    {
+      "action": "add",
+      "id": "proposal-2026-11-27--2026-11-23--ehds-ehr-format-consultations-open",
+      "reason": "Commission launches two EHDS implementing regulation consultations on EHR exchange format and secondary use.",
+      "card": {
+        "id": "2026-11-23--ehds-ehr-format-consultations-open",
+        "d": "2026-11-23",
+        "l": "23 Nov 2026",
+        "y": 2026,
+        "t": "EHDS: Implementing Regulation Consultations Open",
+        "x": "Commission publishes two draft implementing regulations for EHDS: European EHR exchange format and secondary use provisions. Public consultation ongoing.",
+        "u": "https://hadea.ec.europa.eu/",
+        "tp": [
+          "data",
+          "ehds"
+        ],
+        "tg": [
+          "draft",
+          "medium"
+        ],
+        "v": "n"
+      }
+    },
+    {
+      "action": "add",
+      "id": "proposal-2026-11-27--2026-11-13--en-60601-2-4-a2-defibrillators-published",
+      "reason": "Amendment EN 60601-2-4:2011/A2:2026 for cardiac defibrillators published, requires integration into technical files.",
+      "card": {
+        "id": "2026-11-13--en-60601-2-4-a2-defibrillators-published",
         "d": "2026-11-13",
         "l": "13 Nov 2026",
         "y": 2026,
-        "t": "EN 60601-2-4:2011/A2:2026 — Defibrillator Amendment",
-        "x": "Amendment A2 to cardiac defibrillator safety standard published. Review for changes to design, testing, or labeling requirements. Transition date pending OJEU publication.",
+        "t": "EN 60601-2-4:2011/A2:2026 Published",
+        "x": "Amendment for cardiac defibrillators (safety and essential performance) published. Date of enforcement pending OJEU publication.",
         "u": "https://standards.cencenelec.eu/ords/f?p=CENELEC:84",
         "tp": [
-          "standards"
-        ],
-        "tg": [
-          "new",
-          "medium"
-        ],
-        "v": "n"
-      }
-    },
-    {
-      "action": "add",
-      "id": "proposal-2026-11-20--2026-10-23--en-iec-60601-2-28-a1-xray-tubes",
-      "reason": "Amendment to IEC 60601-2-28 for X-ray tube assemblies published, may affect diagnostic imaging devices.",
-      "card": {
-        "id": "2026-10-23--en-iec-60601-2-28-a1-xray-tubes",
-        "d": "2026-10-23",
-        "l": "23 Oct 2026",
-        "y": 2026,
-        "t": "EN IEC 60601-2-28:2019/A1:2026 — X-ray Tube Amendment",
-        "x": "Amendment A1 to X-ray tube assembly standard published. Review for changes to safety and essential performance requirements for diagnostic imaging.",
-        "u": "https://standards.cencenelec.eu/ords/f?p=CENELEC:84",
-        "tp": [
-          "standards"
-        ],
-        "tg": [
-          "new",
-          "medium"
-        ],
-        "v": "n"
-      }
-    },
-    {
-      "action": "add",
-      "id": "proposal-2026-11-20--2026-11-15--en-iso-11607-3-packaging-processes",
-      "reason": "New Part 3 of ISO 11607 published, defining criteria for developing forming, sealing and assembly processes for sterile MD packaging.",
-      "card": {
-        "id": "2026-11-15--en-iso-11607-3-packaging-processes",
-        "d": "2026-11-15",
-        "l": "Nov 2026",
-        "y": 2026,
-        "t": "EN ISO 11607-3:2026 — Packaging Process Development",
-        "x": "Part 3 defines methodology for designing and developing forming, sealing and assembly processes for sterile MD packaging systems. Verify process documentation against new criteria. Check OJEU for harmonized status.",
-        "u": "https://standards.cencenelec.eu/ords/f?p=CEN:84",
-        "tp": [
-          "standards"
+          "standards",
+          "mdr"
         ],
         "tg": [
           "new",
