@@ -577,35 +577,35 @@
   },
   {
     "key": "std-60601-2",
-    "title": "EN 60601-2-4:2011/A2:2026 et EN 60601-2-28:2019/A1:2026 : amendements publiés pour défibrillateurs et tubes à rayons X",
-    "last_status": "new",
+    "title": "EN 60601-2-4:2011/A2:2026 et EN 60601-2-28:2019/A1:2026 publiées",
+    "last_status": "final",
     "source_url": "https://standards.cencenelec.eu/ords/f?p=CENELEC:84",
     "first_seen": "2026-10-23",
-    "last_seen": "2026-11-20"
+    "last_seen": "2026-11-27"
   },
   {
     "key": "std-24970",
-    "title": "FprEN ISO/IEC 24970 (AI system logging) : vote final en cours",
-    "last_status": "draft",
-    "source_url": "https://standards.cencenelec.eu/ords/f?p=205:22:::::FSP_ORG_ID,FSP_LANG_ID:2916257,25&cs=114251C6C0B684FBBC069923513BF6348",
+    "title": "FprEN ISO/IEC 24970 (logging IA) : vote final achevé le 24 novembre",
+    "last_status": "final",
+    "source_url": "https://standards.cencenelec.eu/ords/f?p=205:22:::::FSP_ORG_ID,FSP_LANG_ID:2916257,25",
     "first_seen": "2026-10-23",
-    "last_seen": "2026-10-30"
+    "last_seen": "2026-11-27"
   },
   {
     "key": "std-27018",
-    "title": "EN ISO/IEC 27018:2026 : protection PII dans les clouds publics",
+    "title": "EN ISO/IEC 27018:2026 publiée : protection PII dans clouds publics",
     "last_status": "final",
-    "source_url": "https://standards.cencenelec.eu/ords/f?p=CENELEC:84",
+    "source_url": "https://standards.cencenelec.eu/ords/f?p=CEN:84",
     "first_seen": "2026-10-30",
-    "last_seen": "2026-10-30"
+    "last_seen": "2026-11-27"
   },
   {
     "key": "std-18229-2",
-    "title": "prEN 18229-2 (transparence IA) : vote final prévu le 7 mars 2027",
+    "title": "prEN 18229-2 (biais IA) : enquête publique jusqu'au 24 décembre 2026",
     "last_status": "draft",
-    "source_url": "https://standards.cencenelec.eu/ords/f?p=205:22:::::FSP_ORG_ID,FSP_LANG_ID:2916257,25&cs=114251C6C0B684FBBC069923513BF6348",
+    "source_url": "https://standards.cencenelec.eu/ords/f?p=205:22:::::FSP_ORG_ID,FSP_LANG_ID:2916257,25",
     "first_seen": "2026-10-30",
-    "last_seen": "2026-10-30"
+    "last_seen": "2026-11-27"
   },
   {
     "key": "fda-mise-a-jour-des-pages-pccp-26-octobre",
@@ -688,7 +688,7 @@
     "last_seen": "2026-11-13"
   },
   {
-    "key": "mdcg-2026-4-rev-1-retard-pour-le-module-ss-c-p-d-eudamed",
+    "key": "mdcg-2026-4-rev-1-mise-a-jour-de-la-gestion-des-resumes-ss-c-p-dans-eudamed",
     "title": "MDCG 2026-4 rev.1 : mise à jour de la gestion des résumés SS(C)P dans EUDAMED",
     "last_status": "new",
     "source_url": "https://health.ec.europa.eu/latest-updates/new-revision-mdcg-position-paper-management-sscp-eudamed-after-mandatory-use-2026-10-30_en",
@@ -782,5 +782,101 @@
     "source_url": "https://www.gov.uk/government/news/new-mhra-service-to-support-medicines-innovation-and-strengthen-uk-manufacturing",
     "first_seen": "2026-11-20",
     "last_seen": "2026-11-20"
+  },
+  {
+    "key": "mdcg-2026-7-nouveaux-rapports-d-evaluation-technique-et-psur-pour-eudamed",
+    "title": "MDCG 2026-7 : nouveaux rapports d'évaluation technique et PSUR pour EUDAMED",
+    "last_status": "new",
+    "source_url": "https://health.ec.europa.eu/node/17927",
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-11-27"
+  },
+  {
+    "key": "date-limite-eudamed-28-novembre-enregistrement-des-dispositifs-existants",
+    "title": "Date limite EUDAMED 28 novembre : enregistrement des dispositifs existants",
+    "last_status": "in-force",
+    "source_url": "https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance_en",
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-11-27"
+  },
+  {
+    "key": "std-40000-1",
+    "title": "EN 40000-1-1 et EN 40000-1-2 : premières normes CRA publiées",
+    "last_status": "final",
+    "source_url": "https://standards.cencenelec.eu/ords/f?p=CEN:84",
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-11-27"
+  },
+  {
+    "key": "std-18229-4",
+    "title": "prEN 18229-4 (transparence IA) : enquête publique en cours jusqu'au 11 février 2027",
+    "last_status": "draft",
+    "source_url": "https://standards.cencenelec.eu/ords/f?p=205:22:::::FSP_ORG_ID,FSP_LANG_ID:2916257,25",
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-11-27"
+  },
+  {
+    "key": "std-18229-5",
+    "title": "prEN 18229-5 (surveillance humaine IA) : vote final reporté au 1er juillet 2027",
+    "last_status": "draft",
+    "source_url": "https://standards.cencenelec.eu/ords/f?p=205:22:::::FSP_ORG_ID,FSP_LANG_ID:2916257,25",
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-11-27"
+  },
+  {
+    "key": "enisa-publie-un-outil-de-cartographie-cybersecurite-pour-le-secteur-sante",
+    "title": "ENISA publie un outil de cartographie cybersécurité pour le secteur santé",
+    "last_status": "new",
+    "source_url": "https://www.enisa.europa.eu/",
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-11-27"
+  },
+  {
+    "key": "commission-lance-deux-consultations-ehds-le-23-novembre",
+    "title": "Commission lance deux consultations EHDS le 23 novembre",
+    "last_status": "draft",
+    "source_url": "https://hadea.ec.europa.eu/",
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-11-27"
+  },
+  {
+    "key": "france-ansm-8-cas-d-evenements-indesirables-lies-a-des-conseils-d-ia-conversatio",
+    "title": "France — ANSM : 8 cas d'événements indésirables liés à des conseils d'IA conversationnelle",
+    "last_status": "new",
+    "source_url": "https://ansm.sante.fr/",
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-11-27"
+  },
+  {
+    "key": "france-decision-ansm-du-25-novembre-sur-controle-qualite-radiotherapie",
+    "title": "France — Décision ANSM du 25 novembre sur contrôle qualité radiothérapie",
+    "last_status": "in-force",
+    "source_url": "https://ansm.sante.fr/",
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-11-27"
+  },
+  {
+    "key": "france-consultation-doctrine-numerique-en-sante-2027-et-hds-ouverte-le-23-novemb",
+    "title": "France — Consultation Doctrine numérique en santé 2027 et HDS ouverte le 23 novembre",
+    "last_status": "draft",
+    "source_url": "https://esante.gouv.fr/",
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-11-27"
+  },
+  {
+    "key": "mhra-et-nice-lancent-ai-in-mental-health-airlock-le-23-novembre",
+    "title": "MHRA et NICE lancent AI in Mental Health Airlock le 23 novembre",
+    "last_status": "new",
+    "source_url": "https://www.gov.uk/government/news/ai-in-mental-health-airlock-to-support-safe-innovation",
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-11-27"
+  },
+  {
+    "key": "mhra-annonce-collaboration-reglementaire-ia-avec-singapour-hsa",
+    "title": "MHRA annonce collaboration réglementaire IA avec Singapour HSA",
+    "last_status": "new",
+    "source_url": "https://www.gov.uk/government/news/mhra-sets-out-regulatory-approach-to-next-generation-innovation",
+    "first_seen": "2026-11-27",
+    "last_seen": "2026-11-27"
   }
 ]
